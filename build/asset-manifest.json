@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/static/css/main.0a8da210.css",
+    "main.js": "/static/js/main.851c4ff6.js",
+    "static/media/digital.jpg": "/static/media/digital.9b75f98b1affbc0f6f16.jpg",
+    "static/media/data.jpg": "/static/media/data.9745bc969f13ebb3f4c2.jpg",
+    "static/media/email append.jpg": "/static/media/email append.019ec6e9bc803d05f47b.jpg",
+    "static/media/verification.jpg": "/static/media/verification.97368c366998be4ad9a9.jpg",
+    "static/media/PrivacyPolicy2.jpg": "/static/media/PrivacyPolicy2.4e0b2a499bc1987fe4b0.jpg",
+    "static/media/data validation.jpg": "/static/media/data validation.81c16685ac8a794f6b4d.jpg",
+    "static/media/dataappentend.jpg": "/static/media/dataappentend.134fd863b31a04942bee.jpg",
+    "static/media/EmailAppending2.jpg": "/static/media/EmailAppending2.edde4f0a76d110e4c22d.jpg",
+    "static/media/code.jpg": "/static/media/code.a965da49a12fd55ce927.jpg",
+    "static/media/hero.jpg": "/static/media/hero.f0fd3754ae04e7aa46bf.jpg",
+    "static/media/privacy.jpg": "/static/media/privacy.2e6d82e0e623834c7933.jpg",
+    "index.html": "/index.html",
+    "main.0a8da210.css.map": "/static/css/main.0a8da210.css.map",
+    "main.851c4ff6.js.map": "/static/js/main.851c4ff6.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0a8da210.css",
+    "static/js/main.851c4ff6.js"
+  ]
+}
